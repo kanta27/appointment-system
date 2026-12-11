@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Now calling · KeshavSoft Clinic</title>
+  <meta name="theme-color" content="#062a33">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../shared/fonts/atkinson-hyperlegible-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="display.css">
+</head>
+<body>
+  <div class="screen">
+    <header class="d-head">
+      <span class="d-brand"><i data-icon="stethoscope"></i> KeshavSoft Clinic</span>
+      <span class="d-room">Consultation room 1</span>
+    </header>
+
+    <main class="stage" aria-live="assertive" aria-atomic="true">
+      <p class="stage-label" id="label">Now calling</p>
+      <p class="token num" id="token">—</p>
+      <p class="patient" id="patient"></p>
+      <p class="status-line" id="status-line" data-tone="idle">Please wait for your number to be called</p>
+    </main>
+
+    <section class="upnext" aria-label="Up next">
+      <h2 class="upnext-title">Up next</h2>
+      <ol class="upnext-list num" id="upnext"></ol>
+    </section>
+
+    <footer class="d-foot">
+      <span class="clock num" id="clock"></span>
+      <button class="mute" id="mute" type="button" aria-pressed="false"></button>
+      <span class="conn" id="conn" data-state="offline" role="status">Connecting…</span>
+    </footer>
+  </div>
+
+  <div class="sound-gate" id="sound-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <button class="gate-btn" id="gate-btn" type="button">
+      <i data-icon="volume"></i>
+      <span id="gate-title">Tap to enable sound</span>
+      <small>Browsers need one tap before they can play the call chime.</small>
+    </button>
+  </div>
+
+  <script type="module" src="display.js"></script>
+</body>
+</html>
