@@ -15,7 +15,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.11",
     "hono": "^4.13.24",
-    "json-api-builder-orchestrator": "github:keshavsoft/json-api-builder-orchestrator",
+    "json-api-builder-orchestrator": "github:keshavsoft/json-api-builder-orchestrator#ab79f248cf6412316516f8963faf5117e1b6be3a",
     "ws": "^8.23.2"
   }
 }
