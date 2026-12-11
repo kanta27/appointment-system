@@ -1,7 +1,7 @@
 // Waiting-room display: shows the called appointment, updates live, chimes and announces.
 import { api } from "../shared/api.js";
 import { connectLive } from "../shared/socket.js";
-import { spokenNumber } from "../shared/format.js";
+import { spokenNumber, longDate } from "../shared/format.js";
 import { hydrateIcons, icon } from "../shared/icons.js";
 
 const $ = (sel) => document.querySelector(sel);
@@ -147,6 +147,7 @@ function tick() {
 }
 tick();
 setInterval(tick, 10_000);
+$("#date").textContent = longDate();
 hydrateIcons();
 renderMute();
 refresh();

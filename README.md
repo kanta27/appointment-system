@@ -186,7 +186,7 @@ WebSocket `/ws`, server → client JSON: `{ type: "registered" | "called" | "upd
 - **Multiple display screens**: every connected socket gets every broadcast; LAN URLs are printed at startup.
 - **Notification sound**: two-tone "ding-dong" made with the Web Audio API (no audio file), after a one-time "Tap to enable sound" (browser autoplay policy).
 - **Audio announcement**: `speechSynthesis` says "Appointment A 0 0 4, Ravi Kumar, please proceed to the doctor" with an `en-IN` voice when available; a Sound on/off toggle is saved in `localStorage`.
-- Extras: two front-desk tabs stay in sync, buttons are disabled while their request runs (no double calls), filter chips with counts, masked mobiles (98480••••45), responsive from 375 px to 1920 px.
+- Extras: two front-desk tabs stay in sync, buttons are disabled while their request runs (no double calls), filter chips with counts, masked mobiles (98480•••45, one bullet per hidden digit), responsive from 375 px to 1920 px.
 
 ## 9. Known limits
 

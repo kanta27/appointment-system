@@ -38,6 +38,8 @@
   --done-bg: #edf1f3;     --done-ink: #4b5f6b;
   --error: #b42318;       --error-tint: #fdecea;
 
+  --focus: #0e7490;
+
   --radius: 10px;
   --radius-sm: 7px;
   --shadow: 0 1px 2px rgba(15, 42, 55, 0.06), 0 4px 14px rgba(15, 42, 55, 0.06);
@@ -46,11 +48,12 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--ground); line-height: 1.5; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--ground); line-height: 1.5; caret-color: var(--teal); accent-color: var(--teal); }
+* { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 h1, h2, h3, p { margin: 0; }
 button, input, select { font: inherit; color: inherit; }
 ::selection { background: #bde6f0; color: var(--ink); }
-:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 4px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
 .num { font-variant-numeric: tabular-nums; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .icon { width: 1.15em; height: 1.15em; flex: none; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

@@ -4,10 +4,10 @@ export function escapeHtml(value) {
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch]);
 }
 
-// 9848012345 -> 98480••••45
+// 9848012345 -> 98480•••45 (one bullet per hidden digit)
 export function maskMobile(mobile = "") {
   const m = String(mobile);
-  return m.length === 10 ? `${m.slice(0, 5)}••••${m.slice(8)}` : m;
+  return m.length === 10 ? `${m.slice(0, 5)}•••${m.slice(8)}` : m;
 }
 
 export function timeOf(iso) {

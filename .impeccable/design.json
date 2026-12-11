@@ -1,0 +1,753 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T00:00:00Z",
+  "title": "Design System: KeshavSoft Clinic",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Pale Clinic Ground",
+        "canonical": "#f4f8fa",
+        "tonalRamp": [
+          "#262627",
+          "#444546",
+          "#626465",
+          "#808283",
+          "#9fa1a2",
+          "#bdc0c1",
+          "#d8dcde",
+          "#eff3f5"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "White Panel",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#454545",
+          "#636363",
+          "#828282",
+          "#a1a1a1",
+          "#bfbfbf",
+          "#dbdbdb",
+          "#f2f2f2"
+        ]
+      },
+      "panel-2": {
+        "role": "neutral",
+        "displayName": "Cool Wash",
+        "canonical": "#eef4f7",
+        "tonalRamp": [
+          "#252627",
+          "#434546",
+          "#616465",
+          "#7f8384",
+          "#9da1a3",
+          "#bbc0c2",
+          "#d7dcdf",
+          "#edf3f6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Ink",
+        "canonical": "#0f2a37",
+        "tonalRamp": [
+          "#102b38",
+          "#324954",
+          "#546770",
+          "#75858c",
+          "#97a3a8",
+          "#b9c1c4",
+          "#d8dcde",
+          "#f1f3f3"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#3f5866",
+        "tonalRamp": [
+          "#1d282f",
+          "#344854",
+          "#516774",
+          "#73858f",
+          "#95a3ab",
+          "#b8c1c6",
+          "#d7dcdf",
+          "#f1f3f4"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Quiet Slate",
+        "canonical": "#536a77",
+        "tonalRamp": [
+          "#1f282d",
+          "#384850",
+          "#516774",
+          "#728590",
+          "#95a3ab",
+          "#b7c1c6",
+          "#d7dcdf",
+          "#f1f3f4"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d6e3ea",
+        "tonalRamp": [
+          "#242728",
+          "#424648",
+          "#5f6468",
+          "#7c8387",
+          "#99a2a7",
+          "#b6c1c7",
+          "#d1dee4",
+          "#eef3f6"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Firm Hairline",
+        "canonical": "#b8cbd6",
+        "tonalRamp": [
+          "#232729",
+          "#3f464a",
+          "#5c656b",
+          "#78848b",
+          "#94a3ac",
+          "#b0c2cd",
+          "#d1dde5",
+          "#eff3f6"
+        ]
+      },
+      "teal": {
+        "role": "primary",
+        "displayName": "Clinic Teal",
+        "canonical": "#0e7490",
+        "tonalRamp": [
+          "#062e39",
+          "#0a5367",
+          "#137792",
+          "#4192a8",
+          "#70acbd",
+          "#9ec7d2",
+          "#c9e0e6",
+          "#ecf4f6"
+        ]
+      },
+      "teal-hover": {
+        "role": "primary",
+        "displayName": "Pressed Teal",
+        "canonical": "#0b5f77",
+        "tonalRamp": [
+          "#052e3a",
+          "#0a5368",
+          "#287287",
+          "#528d9f",
+          "#7ca9b6",
+          "#a7c5ce",
+          "#cedfe3",
+          "#edf3f5"
+        ]
+      },
+      "teal-deep": {
+        "role": "primary",
+        "displayName": "Deep Teal-Navy",
+        "canonical": "#0b3d4d",
+        "tonalRamp": [
+          "#082d39",
+          "#204e5c",
+          "#446b77",
+          "#698892",
+          "#8ea5ac",
+          "#b3c2c7",
+          "#d4dde0",
+          "#f0f3f4"
+        ]
+      },
+      "teal-tint": {
+        "role": "primary",
+        "displayName": "Teal Mist",
+        "canonical": "#e3f4f8",
+        "tonalRamp": [
+          "#242727",
+          "#414647",
+          "#5e6566",
+          "#7b8486",
+          "#98a3a6",
+          "#b4c2c5",
+          "#cfdee2",
+          "#e6f5f9"
+        ]
+      },
+      "green": {
+        "role": "secondary",
+        "displayName": "Health Green",
+        "canonical": "#047857",
+        "tonalRamp": [
+          "#023124",
+          "#035940",
+          "#0e7d5e",
+          "#3d977d",
+          "#6db09d",
+          "#9ccabd",
+          "#c8e1da",
+          "#ebf4f2"
+        ]
+      },
+      "green-hover": {
+        "role": "secondary",
+        "displayName": "Pressed Green",
+        "canonical": "#03644a",
+        "tonalRamp": [
+          "#013125",
+          "#035942",
+          "#227760",
+          "#4e9280",
+          "#79ad9f",
+          "#a4c7be",
+          "#cce0db",
+          "#edf4f2"
+        ]
+      },
+      "green-tint": {
+        "role": "secondary",
+        "displayName": "Green Mist",
+        "canonical": "#e6f5ef",
+        "tonalRamp": [
+          "#242726",
+          "#424644",
+          "#5f6562",
+          "#7c8481",
+          "#99a39f",
+          "#b6c2bd",
+          "#d1dfd9",
+          "#e8f6f0"
+        ]
+      },
+      "waiting-bg": {
+        "role": "tertiary",
+        "displayName": "Waiting Amber Wash",
+        "canonical": "#fef3c7",
+        "tonalRamp": [
+          "#28261f",
+          "#484539",
+          "#686452",
+          "#88836b",
+          "#a9a184",
+          "#c9c09d",
+          "#e6dcb4",
+          "#fef3c7"
+        ]
+      },
+      "waiting-ink": {
+        "role": "tertiary",
+        "displayName": "Waiting Amber Ink",
+        "canonical": "#8a3d06",
+        "tonalRamp": [
+          "#482003",
+          "#813906",
+          "#9b592a",
+          "#ae7a54",
+          "#c29a7e",
+          "#d6bba8",
+          "#e8d9ce",
+          "#f7f1ee"
+        ]
+      },
+      "waiting-dot": {
+        "role": "tertiary",
+        "displayName": "Waiting Amber Dot",
+        "canonical": "#d97706",
+        "tonalRamp": [
+          "#3f2302",
+          "#713e03",
+          "#a45a05",
+          "#d67606",
+          "#e29741",
+          "#ebb97e",
+          "#f4d8b7",
+          "#fbf1e5"
+        ]
+      },
+      "called-bg": {
+        "role": "tertiary",
+        "displayName": "Called Blue Wash",
+        "canonical": "#dbeafe",
+        "tonalRamp": [
+          "#24272a",
+          "#41454b",
+          "#5e646d",
+          "#7b838e",
+          "#97a2b0",
+          "#b4c1d1",
+          "#cfddf0",
+          "#ebf3fe"
+        ]
+      },
+      "called-ink": {
+        "role": "tertiary",
+        "displayName": "Called Blue Ink",
+        "canonical": "#1d4ed8",
+        "tonalRamp": [
+          "#0e266b",
+          "#1a45c0",
+          "#3964dd",
+          "#6082e4",
+          "#87a1ea",
+          "#aebff1",
+          "#d2dbf7",
+          "#eff2fc"
+        ]
+      },
+      "called-dot": {
+        "role": "tertiary",
+        "displayName": "Called Blue Dot",
+        "canonical": "#2563eb",
+        "tonalRamp": [
+          "#0f285e",
+          "#1b47a9",
+          "#2a67eb",
+          "#5485ef",
+          "#7ea3f3",
+          "#a8c1f7",
+          "#cedcfb",
+          "#eef3fd"
+        ]
+      },
+      "done-bg": {
+        "role": "tertiary",
+        "displayName": "Done Grey Wash",
+        "canonical": "#edf1f3",
+        "tonalRamp": [
+          "#262627",
+          "#444546",
+          "#626465",
+          "#808284",
+          "#9ea1a2",
+          "#bdc0c1",
+          "#d8dcde",
+          "#eff3f5"
+        ]
+      },
+      "done-ink": {
+        "role": "tertiary",
+        "displayName": "Done Grey Ink",
+        "canonical": "#4b5f6b",
+        "tonalRamp": [
+          "#1f282d",
+          "#384750",
+          "#546772",
+          "#75858e",
+          "#97a3aa",
+          "#b9c1c5",
+          "#d8dcdf",
+          "#f1f3f3"
+        ]
+      },
+      "error": {
+        "role": "tertiary",
+        "displayName": "Alert Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#6a150e",
+          "#b6271d",
+          "#c24b42",
+          "#ce6e67",
+          "#da928c",
+          "#e6b5b1",
+          "#f1d6d4",
+          "#faf0ef"
+        ]
+      },
+      "error-tint": {
+        "role": "tertiary",
+        "displayName": "Alert Red Wash",
+        "canonical": "#fdecea",
+        "tonalRamp": [
+          "#282625",
+          "#494443",
+          "#696261",
+          "#89807f",
+          "#aa9e9d",
+          "#cabcbb",
+          "#e8d8d6",
+          "#fdefee"
+        ]
+      },
+      "board-field": {
+        "role": "neutral",
+        "displayName": "Board Field",
+        "canonical": "#062a33",
+        "tonalRamp": [
+          "#0a2d36",
+          "#2c4b52",
+          "#4f686f",
+          "#72868b",
+          "#94a4a8",
+          "#b7c1c4",
+          "#d7dcde",
+          "#f1f3f3"
+        ]
+      },
+      "board-strip": {
+        "role": "neutral",
+        "displayName": "Board Strip",
+        "canonical": "#0a3a46",
+        "tonalRamp": [
+          "#082e37",
+          "#224d58",
+          "#466a74",
+          "#6b888f",
+          "#8fa5aa",
+          "#b3c2c6",
+          "#d5dddf",
+          "#f0f3f4"
+        ]
+      },
+      "board-ink": {
+        "role": "neutral",
+        "displayName": "Board White",
+        "canonical": "#f2fbfd",
+        "tonalRamp": [
+          "#252727",
+          "#434546",
+          "#616465",
+          "#7e8384",
+          "#9ca2a3",
+          "#bac1c2",
+          "#d5dddf",
+          "#ebf4f6"
+        ]
+      },
+      "board-accent": {
+        "role": "primary",
+        "displayName": "Signal Cyan",
+        "canonical": "#5fd3ea",
+        "tonalRamp": [
+          "#132b30",
+          "#234d56",
+          "#32707c",
+          "#4292a2",
+          "#51b4c8",
+          "#67d5eb",
+          "#aae8f4",
+          "#e1f7fb"
+        ]
+      },
+      "board-muted": {
+        "role": "neutral",
+        "displayName": "Board Muted",
+        "canonical": "#9fc7d1",
+        "tonalRamp": [
+          "#20282a",
+          "#39484b",
+          "#53676d",
+          "#6c878e",
+          "#86a7b0",
+          "#9fc7d1",
+          "#c9e0e5",
+          "#ecf4f6"
+        ]
+      },
+      "board-soft": {
+        "role": "neutral",
+        "displayName": "Board Soft",
+        "canonical": "#c9e6ed",
+        "tonalRamp": [
+          "#222728",
+          "#3e4749",
+          "#596669",
+          "#758589",
+          "#90a5aa",
+          "#abc4ca",
+          "#c4e1e8",
+          "#e9f5f8"
+        ]
+      },
+      "board-done": {
+        "role": "neutral",
+        "displayName": "Board Faded",
+        "canonical": "#8fb6c0",
+        "tonalRamp": [
+          "#1f282a",
+          "#38484c",
+          "#52686d",
+          "#6b888f",
+          "#84a8b1",
+          "#a6c5cd",
+          "#cddfe3",
+          "#edf3f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "board-token": {
+        "displayName": "Board Token",
+        "purpose": "The called number on the waiting-room TV, pure white, flips in on each call."
+      },
+      "board-label": {
+        "displayName": "Board Label",
+        "purpose": "Uppercase tracked 'Now calling' and 'Up next' labels on the TV only."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Token in the desk's now-serving card, Deep Teal-Navy, tabular."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Landing page title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel titles with a leading teal icon."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Inputs and running text; tables at 15px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, chips and buttons (buttons 15px)."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Help text, table headers and badges (700 for headers and badges)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel-ambient",
+        "value": "0 1px 2px rgba(15, 42, 55, 0.06), 0 4px 14px rgba(15, 42, 55, 0.06)",
+        "purpose": "Panels and landing doors at rest; the only lift on the desk."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 3px rgba(14, 116, 144, 0.2)",
+        "purpose": "Focused text input, with a teal border."
+      },
+      {
+        "name": "error-halo",
+        "value": "0 0 0 3px rgba(180, 35, 24, 0.12)",
+        "purpose": "Invalid text input, with a red border."
+      },
+      {
+        "name": "fresh-row-ring",
+        "value": "inset 0 0 0 2px #7cc8db",
+        "purpose": "The appointment row that just changed."
+      },
+      {
+        "name": "overlay-lift",
+        "value": "0 20px 60px rgba(0, 0, 0, 0.4)",
+        "purpose": "Board sound-unlock dialog only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-standard",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions and keyframes."
+      },
+      {
+        "name": "state",
+        "value": "160ms",
+        "purpose": "Background, border and colour changes on buttons, chips, inputs."
+      },
+      {
+        "name": "press",
+        "value": "120ms",
+        "purpose": "1px button press."
+      },
+      {
+        "name": "row-fade",
+        "value": "400ms",
+        "purpose": "Appointment row background changes."
+      },
+      {
+        "name": "serving-flash",
+        "value": "700ms",
+        "purpose": "Now-serving card tint flash on a new call."
+      },
+      {
+        "name": "token-flip",
+        "value": "720ms",
+        "purpose": "Board token rotateX(-80deg) flip-in with blur clearing."
+      },
+      {
+        "name": "rise",
+        "value": "600ms",
+        "purpose": "Board name (160ms delay) and status line (300ms delay) rising after the flip."
+      },
+      {
+        "name": "called-pulse",
+        "value": "1.6s infinite",
+        "purpose": "Pulsing dot on the Called badge."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "All animation and transition collapse under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desk-stack",
+        "value": "1080px"
+      },
+      {
+        "name": "landing-stack",
+        "value": "760px"
+      },
+      {
+        "name": "desk-phone",
+        "value": "720px"
+      },
+      {
+        "name": "board-narrow",
+        "value": "600px"
+      },
+      {
+        "name": "board-short",
+        "value": "max-height 560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Register and Call next; the one action colour.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Call next</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:0 18px; border-radius:7px; border:1px solid transparent; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; font-weight:700; font-size:15px; cursor:pointer; transition:background-color 160ms cubic-bezier(0.16,1,0.3,1), border-color 160ms cubic-bezier(0.16,1,0.3,1), transform 120ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:active { transform:translateY(1px); } .ds-btn:focus-visible { outline:3px solid #0e7490; outline-offset:2px; } .ds-btn-primary { background:#0e7490; color:#fff; } .ds-btn-primary:hover { background:#0b5f77; }"
+    },
+    {
+      "name": "Success Button",
+      "kind": "button",
+      "refersTo": "button-success",
+      "description": "Complete only.",
+      "html": "<button class=\"ds-btn-success\">Complete</button>",
+      "css": ".ds-btn-success { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 18px; border-radius:7px; border:1px solid transparent; background:#047857; color:#fff; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; font-weight:700; font-size:15px; cursor:pointer; transition:background-color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-success:hover { background:#03644a; } .ds-btn-success:active { transform:translateY(1px); } .ds-btn-success:focus-visible { outline:3px solid #0e7490; outline-offset:2px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary actions such as Call again.",
+      "html": "<button class=\"ds-btn-outline\">Call again</button>",
+      "css": ".ds-btn-outline { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 18px; border-radius:7px; border:1px solid #b8cbd6; background:#fff; color:#0f2a37; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; font-weight:700; font-size:15px; cursor:pointer; transition:border-color 160ms cubic-bezier(0.16,1,0.3,1), color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-outline:hover { border-color:#0e7490; color:#0e7490; } .ds-btn-outline:active { transform:translateY(1px); } .ds-btn-outline:focus-visible { outline:3px solid #0e7490; outline-offset:2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Register form field with bold label and help text.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Patient name</span><input class=\"ds-input\" placeholder=\"Full name\"><span class=\"ds-field-help\">As it should appear on the display.</span></label>",
+      "css": ".ds-field { display:block; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; color:#0f2a37; } .ds-field-label { display:block; font-weight:700; font-size:14px; margin-bottom:6px; } .ds-input { width:100%; min-height:46px; padding:0 14px; border:1px solid #b8cbd6; border-radius:7px; background:#fff; font:inherit; font-size:16px; transition:border-color 160ms cubic-bezier(0.16,1,0.3,1), box-shadow 160ms cubic-bezier(0.16,1,0.3,1); } .ds-input:hover { border-color:#8fa9b7; } .ds-input:focus { outline:none; border-color:#0e7490; box-shadow:0 0 0 3px rgba(14,116,144,0.2); } .ds-field-help { display:block; font-size:13px; color:#536a77; margin-top:6px; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Status filter on the appointments list, with count.",
+      "html": "<div style=\"display:flex;gap:8px\"><button class=\"ds-chip\" aria-pressed=\"true\">All <span>12</span></button><button class=\"ds-chip\" aria-pressed=\"false\">Waiting <span>7</span></button></div>",
+      "css": ".ds-chip { display:inline-flex; align-items:center; gap:8px; min-height:36px; padding:0 12px; border-radius:999px; border:1px solid #b8cbd6; background:#fff; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; font-size:14px; font-weight:700; color:#3f5866; cursor:pointer; transition:background-color 160ms cubic-bezier(0.16,1,0.3,1), border-color 160ms cubic-bezier(0.16,1,0.3,1), color 160ms cubic-bezier(0.16,1,0.3,1); } .ds-chip span { min-width:22px; padding:0 6px; border-radius:999px; background:#eef4f7; font-size:13px; text-align:center; font-variant-numeric:tabular-nums; } .ds-chip:hover { border-color:#0e7490; color:#0e7490; } .ds-chip:focus-visible { outline:3px solid #0e7490; outline-offset:2px; } .ds-chip[aria-pressed=\"true\"] { background:#0e7490; border-color:#0e7490; color:#fff; } .ds-chip[aria-pressed=\"true\"] span { background:rgba(255,255,255,0.22); color:#fff; }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-waiting",
+      "description": "Queue state as colour plus dot, pulsing dot or tick.",
+      "html": "<div style=\"display:flex;gap:8px\"><span class=\"ds-badge ds-badge-waiting\">Waiting</span><span class=\"ds-badge ds-badge-called\">Called</span><span class=\"ds-badge ds-badge-completed\">Completed</span></div>",
+      "css": ".ds-badge { display:inline-flex; align-items:center; gap:6px; padding:3px 10px 3px 8px; border-radius:999px; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; font-size:13px; font-weight:700; } .ds-badge::before { content:\"\"; width:8px; height:8px; border-radius:50%; background:currentColor; } .ds-badge-waiting { background:#fef3c7; color:#8a3d06; } .ds-badge-waiting::before { background:#d97706; } .ds-badge-called { background:#dbeafe; color:#1d4ed8; } .ds-badge-called::before { background:#2563eb; animation:ds-pulse 1.6s ease-out infinite; } .ds-badge-completed { background:#edf1f3; color:#4b5f6b; } .ds-badge-completed::before { width:10px; height:6px; border-radius:0; background:none; border:solid currentColor; border-width:0 0 2px 2px; transform:rotate(-45deg) translate(1px,-1px); } @keyframes ds-pulse { 0% { box-shadow:0 0 0 0 rgba(37,99,235,0.55); } 100% { box-shadow:0 0 0 7px rgba(37,99,235,0); } }"
+    },
+    {
+      "name": "Now Serving Card",
+      "kind": "card",
+      "refersTo": "serving-card",
+      "description": "Desk signature: current token beside the patient name on Teal Mist.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-serving\"><span class=\"ds-serving-token\">A-014</span><div><div class=\"ds-serving-name\">Priya Raman</div><div class=\"ds-serving-meta\">Called 10:42</div></div></div></div>",
+      "css": ".ds-panel { background:#fff; border:1px solid #d6e3ea; border-radius:10px; box-shadow:0 1px 2px rgba(15,42,55,0.06), 0 4px 14px rgba(15,42,55,0.06); padding:22px; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; color:#0f2a37; } .ds-serving { display:flex; align-items:center; gap:18px; min-height:104px; padding:16px 18px; border-radius:7px; background:#e3f4f8; } .ds-serving-token { font-size:56px; font-weight:700; line-height:1; color:#0b3d4d; font-variant-numeric:tabular-nums; letter-spacing:-0.01em; white-space:nowrap; } .ds-serving-name { font-size:20px; font-weight:700; line-height:1.25; } .ds-serving-meta { font-size:14px; color:#3f5866; margin-top:4px; }"
+    },
+    {
+      "name": "Desk Top Bar",
+      "kind": "nav",
+      "refersTo": "topbar",
+      "description": "Deep teal header with brand mark, meta and live dot.",
+      "html": "<header class=\"ds-topbar\"><span class=\"ds-brand\"><span class=\"ds-brand-mark\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M12 5v14M5 12h14\"/></svg></span><span><strong>KeshavSoft Clinic</strong><small>Front desk</small></span></span><span class=\"ds-conn\">Live</span></header>",
+      "css": ".ds-topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 24px; background:#0b3d4d; color:#fff; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; } .ds-brand { display:flex; align-items:center; gap:12px; } .ds-brand-mark { display:grid; place-items:center; width:40px; height:40px; border-radius:10px; background:#0e7490; } .ds-brand strong { display:block; font-size:18px; line-height:1.2; } .ds-brand small { display:block; font-size:13px; color:#a9d5e0; } .ds-conn { display:inline-flex; align-items:center; gap:8px; font-size:14px; color:#d4ecf2; } .ds-conn::before { content:\"\"; width:10px; height:10px; border-radius:50%; background:#22c55e; box-shadow:0 0 0 3px rgba(34,197,94,0.25); }"
+    },
+    {
+      "name": "Board Stage",
+      "kind": "custom",
+      "refersTo": "board-upnext-item",
+      "description": "Waiting-room signature: Now calling label, flipping token, name, up-next pills.",
+      "html": "<div class=\"ds-board\"><div class=\"ds-board-label\">Now calling</div><div class=\"ds-board-token\">A-014</div><div class=\"ds-board-name\">Priya Raman</div><div class=\"ds-board-next\"><span class=\"ds-board-next-title\">Up next</span><span class=\"ds-board-pill\">A-015</span><span class=\"ds-board-pill\">A-016</span></div></div>",
+      "css": ".ds-board { display:grid; justify-items:center; gap:6px; padding:32px 24px 0; background:#062a33; color:#f2fbfd; font-family:\"Atkinson Hyperlegible\", system-ui, sans-serif; text-align:center; } .ds-board-label { font-size:20px; font-weight:700; letter-spacing:0.18em; text-transform:uppercase; color:#5fd3ea; } .ds-board-token { font-size:96px; font-weight:700; line-height:1; letter-spacing:-0.02em; color:#fff; font-variant-numeric:tabular-nums; animation:ds-flip 720ms cubic-bezier(0.16,1,0.3,1) both; transform-origin:50% 60%; } .ds-board-name { font-size:32px; font-weight:700; } .ds-board-next { justify-self:stretch; display:flex; align-items:center; gap:16px; margin-top:20px; padding:14px 24px; background:#0a3a46; border-top:1px solid rgba(255,255,255,0.08); } .ds-board-next-title { font-size:16px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:#9fc7d1; } .ds-board-pill { font-size:28px; font-weight:700; padding:0.1em 0.55em; border-radius:12px; background:rgba(255,255,255,0.08); } @keyframes ds-flip { 0% { transform:perspective(900px) rotateX(-80deg); opacity:0; filter:blur(6px); } 60% { opacity:1; filter:blur(0); } 100% { transform:perspective(900px) rotateX(0); } } @media (prefers-reduced-motion: reduce) { .ds-board-token { animation:none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clinic Front Desk and Its Board",
+    "overview": "This is the category standard for clinic queue software, executed carefully rather than reinvented. Two rooms share one system. The front desk is a light, cool, clinical workspace for a receptionist working fast while talking to a patient: white panels on a pale blue-grey ground, deep teal-navy ink, one teal for actions. The waiting-room board is the same family turned dark: a deep teal-navy field with white token numerals large enough to read from about 5 m away.\n\nDensity is moderate on the desk (a two-column workspace with a register card, a now-serving card and a full appointments table) and minimal on the board (one token, one name, one status line, an up-next strip, a clock). Nothing is decorative. Every colour beyond the neutrals carries a meaning: teal is \"act\", green is \"complete\", amber is \"waiting\", blue is \"called\", grey with a tick is \"done\".\n\nThe one moment of motion with character is the token flip on the board, with the changed row staying highlighted on the desk. Everything else moves only to confirm state.",
+    "keyCharacteristics": [
+      "Cool clinical neutrals with a single teal action colour; deep teal header.",
+      "Atkinson Hyperlegible throughout, tabular numerals on every number.",
+      "Status always shown with colour plus a shape (dot, pulsing dot, tick).",
+      "Light desk, dark board: same hue family, inverted.",
+      "Soft single-layer shadows on panels; flat everywhere else."
+    ],
+    "rules": [
+      {
+        "name": "The One Teal Rule",
+        "body": "Teal is the only action colour on the desk. Green appears only on Complete; status colours never appear on buttons.",
+        "section": "colors"
+      },
+      {
+        "name": "The Colour-Plus-Shape Rule",
+        "body": "No state is conveyed by colour alone: waiting gets a dot, called gets a pulsing dot, completed gets a tick, the live connection gets a dot with a halo.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Rooms Rule",
+        "body": "The desk is light and the board is dark, in the same teal-navy family. Do not put the dark board treatment on the desk or the light panels on the board.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numerals Rule",
+        "body": "Every token, count, time and mobile number uses tabular figures so columns and flipping numbers never jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Only 400 and 700 exist. Hierarchy comes from size and colour, not intermediate weights.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lift Rule",
+        "body": "A panel is the only lifted surface on the desk. Do not stack shadows inside panels.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use Clinic Teal for every primary action and Health Green only for Complete.",
+      "Do pair every status colour with a shape: dot, pulsing dot or tick.",
+      "Do set every number in tabular figures, and keep Atkinson Hyperlegible's slashed zero on tokens.",
+      "Do keep the desk light and the board dark in the same teal-navy family.",
+      "Do keep controls at least 44px tall (34px for compact row controls) with a 3px teal focus outline at 2px offset.",
+      "Do use the standard ease `cubic-bezier(0.16, 1, 0.3, 1)` at 160ms for state changes, and honour reduced motion.",
+      "Do keep the just-changed row highlighted on the desk when a call happens."
+    ],
+    "donts": [
+      "Don't introduce a second action colour or use status hues on buttons.",
+      "Don't convey queue state by colour alone.",
+      "Don't add weights beyond 400 and 700, or a second typeface.",
+      "Don't add shadows inside panels or on the board stage.",
+      "Don't use uppercase tracked labels on the desk; they belong to the board's \"Now calling\" and \"Up next\" labels only.",
+      "Don't add novelty styling or decorative chrome; this is the category standard done well."
+    ]
+  }
+}
