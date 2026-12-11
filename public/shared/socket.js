@@ -1,6 +1,10 @@
+import { DEMO } from "./api.js";
+import { connectDemo } from "./demo-store.js";
+
 // Live updates from /ws with automatic reconnect (1 s, 2 s, 4 s ... up to 10 s).
 // If WebSocket is unavailable or keeps failing, fall back to polling via onPoll every 3 s.
 export function connectLive({ onMessage, onReconnect, onPoll, onState }) {
+  if (DEMO) return connectDemo({ onMessage, onState }); // static host: no server to connect to
   let socket = null;
   let delay = 1000;
   let failures = 0;
