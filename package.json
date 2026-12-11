@@ -1,0 +1,21 @@
+{
+  "name": "keshavsoft-appointment-system",
+  "version": "1.0.0",
+  "description": "Clinic appointment registration and calling system built on KeshavSoft JSON API Builder",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build:api": "node scripts/build-api.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "hono": "^4.13.24",
+    "json-api-builder-orchestrator": "github:keshavsoft/json-api-builder-orchestrator",
+    "ws": "^8.23.2"
+  }
+}
