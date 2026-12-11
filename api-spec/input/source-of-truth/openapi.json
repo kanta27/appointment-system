@@ -1,0 +1,16 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Appointments API", "version": "1.0.0" },
+  "servers": [{ "url": "/api/v1" }],
+  "paths": {
+    "/appointments": {
+      "get": { "operationId": "listAppointments", "summary": "List all appointments", "responses": { "200": { "description": "OK" } } },
+      "post": { "operationId": "createAppointment", "summary": "Create an appointment", "responses": { "201": { "description": "Created" } } }
+    },
+    "/appointments/{id}": {
+      "get": { "operationId": "readAppointment", "summary": "Read one appointment", "responses": { "200": { "description": "OK" }, "404": { "description": "Not found" } } },
+      "put": { "operationId": "updateAppointment", "summary": "Merge-update an appointment", "responses": { "200": { "description": "OK" }, "404": { "description": "Not found" } } },
+      "delete": { "operationId": "deleteAppointment", "summary": "Delete an appointment", "responses": { "200": { "description": "OK" }, "404": { "description": "Not found" } } }
+    }
+  }
+}
