@@ -1,0 +1,99 @@
+/* Shared tokens and primitives for both screens. */
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap;
+  src: url("fonts/atkinson-hyperlegible-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 400; font-display: swap;
+  src: url("fonts/atkinson-hyperlegible-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1EFF, U+20A0-20C4, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap;
+  src: url("fonts/atkinson-hyperlegible-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD; }
+@font-face { font-family: "Atkinson Hyperlegible"; font-weight: 700; font-display: swap;
+  src: url("fonts/atkinson-hyperlegible-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1EFF, U+20A0-20C4, U+2C60-2C7F, U+A720-A7FF; }
+
+:root {
+  --font: "Atkinson Hyperlegible", system-ui, "Segoe UI", sans-serif;
+
+  --ground: #f4f8fa;
+  --panel: #ffffff;
+  --panel-2: #eef4f7;
+  --ink: #0f2a37;
+  --ink-2: #3f5866;
+  --ink-3: #536a77;
+  --line: #d6e3ea;
+  --line-strong: #b8cbd6;
+
+  --teal: #0e7490;
+  --teal-hover: #0b5f77;
+  --teal-deep: #0b3d4d;
+  --teal-tint: #e3f4f8;
+
+  --green: #047857;
+  --green-hover: #03644a;
+  --green-tint: #e6f5ef;
+
+  --waiting-bg: #fef3c7;  --waiting-ink: #8a3d06;  --waiting-dot: #d97706;
+  --called-bg: #dbeafe;   --called-ink: #1d4ed8;   --called-dot: #2563eb;
+  --done-bg: #edf1f3;     --done-ink: #4b5f6b;
+  --error: #b42318;       --error-tint: #fdecea;
+
+  --radius: 10px;
+  --radius-sm: 7px;
+  --shadow: 0 1px 2px rgba(15, 42, 55, 0.06), 0 4px 14px rgba(15, 42, 55, 0.06);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--font); color: var(--ink); background: var(--ground); line-height: 1.5; }
+h1, h2, h3, p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+::selection { background: #bde6f0; color: var(--ink); }
+:focus-visible { outline: 3px solid #38bdf8; outline-offset: 2px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.icon { width: 1.15em; height: 1.15em; flex: none; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 18px; border-radius: var(--radius-sm);
+  border: 1px solid transparent; font-weight: 700; font-size: 15px; cursor: pointer;
+  transition: background-color 160ms var(--ease), border-color 160ms var(--ease), transform 120ms var(--ease);
+}
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { cursor: not-allowed; opacity: 0.55; }
+.btn[aria-busy="true"] { cursor: progress; }
+.btn-primary { background: var(--teal); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--teal-hover); }
+.btn-success { background: var(--green); color: #fff; }
+.btn-success:hover:not(:disabled) { background: var(--green-hover); }
+.btn-outline { background: var(--panel); border-color: var(--line-strong); color: var(--ink); }
+.btn-outline:hover:not(:disabled) { border-color: var(--teal); color: var(--teal); }
+.btn-sm { min-height: 34px; padding: 0 12px; font-size: 14px; }
+
+/* Status badges: colour plus a dot/tick, so state never relies on colour alone. */
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 8px; border-radius: 999px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.badge-waiting { background: var(--waiting-bg); color: var(--waiting-ink); }
+.badge-waiting::before { background: var(--waiting-dot); }
+.badge-called { background: var(--called-bg); color: var(--called-ink); }
+.badge-called::before { background: var(--called-dot); animation: pulse 1.6s ease-out infinite; }
+.badge-completed { background: var(--done-bg); color: var(--done-ink); }
+.badge-completed::before { width: 10px; height: 6px; border-radius: 0; background: none; border: solid currentColor; border-width: 0 0 2px 2px; transform: rotate(-45deg) translate(1px, -1px); }
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.55); }
+  100% { box-shadow: 0 0 0 7px rgba(37, 99, 235, 0); }
+}
+
+/* Connection dot */
+.conn { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; }
+.conn::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #9aa9b2; }
+.conn[data-state="live"]::before { background: #22c55e; box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.25); }
+.conn[data-state="polling"]::before { background: #f59e0b; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}

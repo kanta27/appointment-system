@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Front desk · KeshavSoft Clinic</title>
+  <meta name="theme-color" content="#0e7490">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../shared/fonts/atkinson-hyperlegible-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../shared/base.css">
+  <link rel="stylesheet" href="doctor.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="../">
+      <span class="brand-mark"><i data-icon="stethoscope"></i></span>
+      <span>
+        <span class="brand-name">KeshavSoft Clinic</span>
+        <span class="brand-sub">Front desk</span>
+      </span>
+    </a>
+    <div class="topbar-meta">
+      <span class="today" id="today"></span>
+      <span class="conn" id="conn" data-state="offline" role="status">Connecting…</span>
+      <a class="btn btn-sm topbar-link" href="../display/" target="_blank" rel="noopener">
+        <i data-icon="monitor"></i> Open display <i data-icon="external" class="icon-sm"></i>
+      </a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div class="side">
+      <section class="panel" aria-labelledby="reg-title">
+        <h2 class="panel-title" id="reg-title"><i data-icon="userPlus"></i> Register patient</h2>
+        <form id="register-form" novalidate>
+          <div class="field">
+            <label for="patientName">Patient name</label>
+            <input id="patientName" name="patientName" autocomplete="off" maxlength="50" required aria-describedby="patientName-error">
+            <p class="field-error" id="patientName-error"></p>
+          </div>
+          <div class="field">
+            <label for="mobile">Mobile number</label>
+            <div class="input-prefix">
+              <span aria-hidden="true">+91</span>
+              <input id="mobile" name="mobile" inputmode="numeric" maxlength="10" autocomplete="off" required aria-describedby="mobile-help mobile-error">
+            </div>
+            <p class="field-help" id="mobile-help">10 digits, starts with 6, 7, 8 or 9</p>
+            <p class="field-error" id="mobile-error"></p>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit" id="register-btn">Register and issue number</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel serving" aria-labelledby="serving-title">
+        <h2 class="panel-title" id="serving-title"><i data-icon="megaphone"></i> Now serving</h2>
+        <div class="serving-body" id="serving" aria-live="polite"></div>
+        <div class="serving-actions">
+          <button class="btn btn-primary btn-block" id="next-btn" type="button"><i data-icon="megaphone"></i> Call next</button>
+          <div class="serving-pair">
+            <button class="btn btn-outline" id="again-btn" type="button"><i data-icon="repeat"></i> Call again</button>
+            <button class="btn btn-success" id="complete-btn" type="button"><i data-icon="check"></i> Complete</button>
+          </div>
+        </div>
+        <p class="form-status" id="serving-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+
+    <section class="panel list" aria-labelledby="list-title">
+      <div class="list-head">
+        <h2 class="panel-title" id="list-title"><i data-icon="clipboard"></i> Today’s appointments</h2>
+        <div class="chips" role="group" aria-label="Filter by status" id="chips">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="num" data-count="all">0</span></button>
+          <button class="chip" type="button" data-filter="waiting" aria-pressed="false">Waiting <span class="num" data-count="waiting">0</span></button>
+          <button class="chip" type="button" data-filter="called" aria-pressed="false">Called <span class="num" data-count="called">0</span></button>
+          <button class="chip" type="button" data-filter="completed" aria-pressed="false">Completed <span class="num" data-count="completed">0</span></button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="appts">
+          <thead>
+            <tr><th scope="col">No.</th><th scope="col">Patient</th><th scope="col">Mobile</th><th scope="col">Registered</th><th scope="col">Status</th><th scope="col"><span class="sr-only">Actions</span></th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="empty" id="empty" hidden>
+          <img src="../shared/img/empty-desk.webp" alt="" width="220" height="165">
+          <p class="empty-title" id="empty-title">No appointments yet today</p>
+          <p class="empty-sub" id="empty-sub">Register the first patient on the left. They’ll get number A-001.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="doctor.js"></script>
+</body>
+</html>
