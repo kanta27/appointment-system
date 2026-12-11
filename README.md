@@ -13,11 +13,15 @@ GitHub Pages serves static files only, so the hosted copy runs in **demo mode**:
 
 ## 1. Overview
 
-| Front desk (1440 px) | Waiting-room display (1920 px) |
-|---|---|
-| ![Doctor screen](docs/screenshots/doctor.png) | ![Display screen](docs/screenshots/display.png) |
+Screenshots taken from the live demo. Click a screenshot to open that screen live.
 
-Phone layout of the front desk: [docs/screenshots/doctor-mobile.png](docs/screenshots/doctor-mobile.png).
+| Front desk (1440 px): [open live](https://kanta27.github.io/appointment-system/doctor/) | Waiting-room display (1920 px): [open live](https://kanta27.github.io/appointment-system/display/) |
+|---|---|
+| [![Doctor screen](docs/screenshots/doctor.png)](https://kanta27.github.io/appointment-system/doctor/) | [![Display screen](docs/screenshots/display.png)](https://kanta27.github.io/appointment-system/display/) |
+
+Phone layout of the front desk: [docs/screenshots/doctor-mobile.png](docs/screenshots/doctor-mobile.png) ([open live on your phone](https://kanta27.github.io/appointment-system/doctor/)).
+
+**Try it:** open the [front desk](https://kanta27.github.io/appointment-system/doctor/) and the [display](https://kanta27.github.io/appointment-system/display/) in two tabs of the same browser, register a patient, then press **Call next**. The display shows the new token, with a chime once sound is enabled.
 
 ## 2. Install and run
 
