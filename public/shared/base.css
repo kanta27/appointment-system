@@ -108,4 +108,9 @@ button, input, select { font: inherit; color: inherit; }
   background: var(--teal-tint); color: var(--teal-deep);
   border: 1px solid var(--line-strong, #b8cbd6); border-radius: 10px;
   font-size: 14px; line-height: 1.45; box-shadow: 0 4px 16px rgb(11 61 77 / 0.12); z-index: 50;
+  display: flex; gap: 12px; align-items: center;
+}
+.demo-note-close {
+  flex: none; min-height: 36px; padding: 0 14px; border: 0; border-radius: 8px;
+  background: var(--teal); color: #fff; font: inherit; font-weight: 700; cursor: pointer;
 }

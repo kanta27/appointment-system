@@ -105,6 +105,8 @@ export function showDemoNote() {
   if (document.body.dataset.screen === "display") return;
   const note = document.createElement("p");
   note.className = "demo-note";
-  note.innerHTML = "Demo mode: this hosted copy runs in your browser and keeps data on this device. Open the front desk and display in the same browser to see live calls. The full Node.js server version is in the repository.";
-  document.body.append(note);
+  note.innerHTML = "<span>Demo mode: this hosted copy runs in your browser and keeps data on this device. Open the front desk and display in the same browser to see live calls. The full Node.js server version is in the repository.</span>"
+    + '<button type="button" class="demo-note-close" aria-label="Dismiss demo note">OK</button>';
+  note.querySelector("button").addEventListener("click", () => { note.remove(); sessionStorage.setItem("demo-note-closed", "1"); });
+  if (!sessionStorage.getItem("demo-note-closed")) document.body.append(note);
 }
